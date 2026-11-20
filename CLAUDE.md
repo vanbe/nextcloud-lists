@@ -6,7 +6,7 @@ Application Nextcloud de TODO / listes de courses, avec partage user/groupe.
 - Backend : PHP 8.2, framework Nextcloud (NC 30+)
 - Frontend : Vue 3 + @nextcloud/vue + Pinia
 - DB : abstraction QBMapper (SQLite en dev, MariaDB/PG en prod)
-- Dev env : Docker (nextcloud:33-apache) + WSL Ubuntu
+- Dev env : Docker (nextcloud:33-apache) + WSL Ubuntu — prod (cloud.vanbe.be) en NC 35 depuis 0.3.7 (validé sur instance NC 35 jetable : API complète + UI)
 
 ## Documentation du projet
 - Architecture générale : `docs/01-architecture.md`
