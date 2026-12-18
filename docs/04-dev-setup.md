@@ -16,7 +16,7 @@ services:
   nextcloud:
     image: nextcloud:30-apache
     ports:
-      - "8080:80"
+      - "8090:80"
     environment:
       NEXTCLOUD_ADMIN_USER: admin
       NEXTCLOUD_ADMIN_PASSWORD: admin

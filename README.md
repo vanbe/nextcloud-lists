@@ -95,7 +95,7 @@ sudo apt install -y nodejs npm make git
 ```bash
 git clone https://github.com/charlesvanbeneden/nextcloud-lists.git
 cd nextcloud-lists
-make docker-up          # starts Nextcloud on http://localhost:8080
+make docker-up          # starts Nextcloud on http://localhost:8090
 make docker-enable      # registers the app path and enables the app
 npm ci && npm run dev   # webpack watch — frontend rebuilt on save
 ```

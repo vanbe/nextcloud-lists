@@ -22,7 +22,7 @@ Fais-le dans cet ordre, ne saute pas d'étape, commit à chaque jalon.
 ## 10. Livrables finaux attendus
 
 - Repo complet conforme à l'arbo §3.
-- `docker-compose.dev.yml` fonctionnel (un `make docker-up` + `make build` + enable et ça tourne sur `http://localhost:8080`).
+- `docker-compose.dev.yml` fonctionnel (un `make docker-up` + `make build` + enable et ça tourne sur `http://localhost:8090`).
 - Archive `lists.tar.gz` produite par `make package`, installable sur une instance NC vierge.
 - `README.md` avec : 3 commandes pour lancer en dev, 3 commandes pour installer en prod, 1 section troubleshooting.
 - Couverture de tests ≥ 60% sur `lib/Service/` (c'est là que vit la logique métier).
